@@ -1,5 +1,5 @@
 #form {
-    width: 600px;
+    width: 700px;
 }
 
 .wrapper {
@@ -13,6 +13,10 @@
 
 .big-txtbox {
     width: 100%;
-    height: 100px;
+    height: 150px;
     box-sizing: border-box;
+}
+
+#fname, #lname, #email, #phonenum, #exp {
+    margin-bottom: 5px;
 }

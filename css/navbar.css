@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: roboto, sans-serif;
 }
 
 ul {
@@ -12,11 +13,13 @@ ul {
     padding: 0;
     overflow: hidden;
     background-color: #333333;
+    align-items: center;
 }
 
 .logo {
     justify-content: flex-start;
     margin-right: auto;
+    margin-left: 20px;
 }
 
 ul li a {
@@ -25,8 +28,10 @@ ul li a {
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
+    font-size: 16px;
+    margin-right: 20px;
 }
 
-ul li a:hover {
+/* ul li a:hover {
     background-color: #111111;
-}
+} */
