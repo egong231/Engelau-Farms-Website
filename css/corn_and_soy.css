@@ -4,6 +4,10 @@
     background-repeat: no-repeat;
     background-attachment: fixed;
     padding: 60px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .corn-page-title {
@@ -13,10 +17,14 @@
     background-repeat: no-repeat;
     background-attachment: fixed;
     padding: 60px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .content-text {
-    padding: 30px;
+    padding: 20px;
 }
 
 .title-header {
@@ -37,13 +45,13 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 30px;
+    /* padding: 30px; */
     text-align: center;
     font-family: roboto, sans-serif;
 }
 
 .image {
-    width: 20%;
+    width: 23%;
     height: auto;
     margin: 10px;
     aspect-ratio: 1/1;
@@ -51,9 +59,11 @@
 }
 
 .content-image {
-    width: 25%;
+    width: 60%;
     height: auto;
-    margin: 0px;
+    padding: 20px;
+    padding-top: 60px;
+    padding-bottom: 60px;
 }
 
 .soybean-team {
@@ -61,7 +71,7 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 30px;
+    /* padding: 30px; */
     text-align: center;
     font-family: roboto, sans-serif;
 }
@@ -71,7 +81,7 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 30px;
+    /* padding: 30px; */
     text-align: center;
     font-family: roboto, sans-serif;
 }
@@ -81,4 +91,10 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
 }
