@@ -57,3 +57,27 @@ p {
 .container {
     background-color: #a8dadc;
 }
+
+@media (max-width: 1000px) {
+    .float-text {
+        float: none;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .float-image {
+        width: 100%;
+        padding: 20px;
+        padding-left: 40px;
+        padding-top: 40px;
+    }
+    .header-image{
+        width: 25%;
+        flex: 0 0 33.333%;
+    }
+    .images {
+        flex-direction: row;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+    }
+}

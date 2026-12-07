@@ -100,3 +100,15 @@ h2 {
     height: auto;
     padding: 15px;
 }
+
+@media (max-width: 800px){
+    .header-image{
+        width: 25%;
+        flex: 0 0 33.333%;
+    }
+    .images {
+        flex-direction: row;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+    }
+}

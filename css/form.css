@@ -53,3 +53,16 @@ button {
     width: 40%;
     height: 180%;
 }
+
+@media (max-width: 800px) {
+    #form {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-bottom: 60px;
+        margin-top: 20px;
+    }
+    .wrapper{
+        place-content: center;
+    }
+}
