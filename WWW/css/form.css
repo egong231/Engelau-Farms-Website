@@ -1,0 +1,68 @@
+#form {
+    width: 700px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 60px;
+    margin-top: 20px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.left-aligned-content {
+    text-align: left;
+}
+
+.big-txtbox {
+    width: 100%;
+    height: 200px;
+    box-sizing: border-box;
+}
+
+#fname, #lname, #email, #phonenum, #exp {
+    margin-bottom: 5px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+}
+
+label {
+    padding-bottom: 10px;
+}
+
+textarea {
+    padding: 12px;
+}
+
+button {
+    width: 40%;
+    height: 180%;
+}
+
+@media (max-width: 800px) {
+    #form {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-bottom: 60px;
+        margin-top: 20px;
+    }
+    .wrapper{
+        place-content: center;
+    }
+}

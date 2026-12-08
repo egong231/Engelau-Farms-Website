@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Jobs/Careers</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/navbar.css">
+        <link rel="stylesheet" href="css/form.css">
+        <link rel="stylesheet" href="css/jobs.css">
+    </head>
+    <body>
+        <ul>
+            <div class="logo">
+                <li><a href="index.html"><img src="images/logoedited.png" width="220"></a></li>
+            </div>
+            <li class="hideOnMobile"><a href="about.html">About Us</a></li>
+            <li class="hideOnMobile"><a href="services.html">Services</a></li>
+            <li class="hideOnMobile"><a href="jobs.html">Jobs</a></li>
+            <li class="hideOnMobile"><a href="contacts.html">Contact Us</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
+        </ul>
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="contacts.html">Contact Us</a></li>
+        </ul>
+        <div class="jobs-page-title">
+            <h1 class="title-header">Join Our Team</h1>
+        </div>
+        <div class="page-content">
+                <div class="content-text">
+                    <h2>Call us here: (812) 521-0730</h2>
+                    <h3>Interest Form</h3>
+                    <p>We are always looking for new additions to our team. If you are interested in working with us, please fill out the form below.</p>
+                </div>
+            <div class="wrapper">
+                <div class="form-container">
+                    <form id="form">
+                        <div class="form-group">
+                            <label for="fname">First name:</label>
+                            <input type="text" id="fname" name="fname" required><br>
+
+                            <label for="email">Email address:</label>
+                            <input type="text" id="email" name="email" required><br>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lname">Last name:</label>
+                            <input type="text" id="lname" name="lname" required><br>
+
+                            <label for="phonenum">Phone number:</label>
+                            <input type="text" id="phonenum" name="phonenum" required><br>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="exp">Experience:</label>
+                            <textarea class="big-txtbox"  id="exp" name="exp" required></textarea><br>
+                            
+                            <label for="addtl">Additional comments:</label>
+                            <textarea class="big-txtbox" id="addtl" name="addtl"></textarea><br>
+                        </div>
+                        
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script src="js/form.js"></script>
+        <script src="js/sidebar.js"></script>
+    </body>
+</html>

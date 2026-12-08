@@ -1,0 +1,41 @@
+.jobs-page-title {
+    background-image: url('../images/jason1.webp');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 60px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-header {
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: roboto, sans-serif;
+}
+
+.content-text {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    font-family: roboto, sans-serif;
+}
+
+h2 {
+    margin: 40px;
+}
+
+h3 {
+    margin: 20px;
+    font-size: 24px;
+}
+
+.page-content {
+    background-color: #f1faee;
+}
