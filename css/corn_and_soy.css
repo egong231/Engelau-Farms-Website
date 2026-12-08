@@ -1,5 +1,5 @@
 .soybean-page-title {
-    background-image: url('../images/harvest_soy.jpg');
+    background-image: url('../images/harvest_soy.JPG');
     background-position: bottom;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -11,7 +11,7 @@
 }
 
 .corn-page-title {
-    background-image: url('../images/harvest_corn1.png');
+    background-image: url('../images/harvest_corn1.PNG');
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -97,4 +97,16 @@
 
 h2 {
     margin-bottom: 20px;
+}
+
+@media (max-width: 800px){
+    .image{
+        width: 25%;
+        flex: 0 0 33.333%;
+    }
+    .images {
+        flex-direction: row;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+    }
 }
